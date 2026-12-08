@@ -1,0 +1,3 @@
+308 assertions passed.
+Covered custom structures, hash collisions/resizing, CSV schemas, graph cycles, shortest paths,
+duplicate imports, save/reload, deletion/undo consistency, allocation budgets and analytics totals.

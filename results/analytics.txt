@@ -1,0 +1,88 @@
+DATASET SUMMARY
+
+Trips loaded  10000
+Stations  898
+Directed observed routes  7728
+Mean duration  14.23 minutes
+Member rides  7345
+Casual rides  2655
+Other/unknown rider category  0
+Weekday rides  7714
+Weekend rides  2286
+Peak starting hour  17:00  (993 rides)
+
+MONTHLY COUNTS
+2024-01  10000
+A full seasonal comparison needs additional months.
+
+TOP 20 BUSIEST STATIONS
+Trip count includes departures and arrivals, with a same-station trip counted once.
+ 1. 31623  Columbus Circle / Union Station  (291 trips)
+ 2. 31229  New Hampshire Ave & T St NW  (230 trips)
+ 3. 31600  5th & K St NW  (214 trips)
+ 4. 31201  15th & P St NW  (206 trips)
+ 5. 31101  14th & V St NW  (205 trips)
+ 6. 31613  Eastern Market Metro / Pennsylvania Ave & 8th St SE  (192 trips)
+ 7. 31603  1st & M St NE  (170 trips)
+ 8. 31627  M St & Delaware Ave NE  (169 trips)
+ 9. 31615  6th & H St NE  (168 trips)
+10. 31200  Massachusetts Ave & Dupont Circle NW  (163 trips)
+11. 31266  11th & M St NW  (157 trips)
+12. 31281  8th & O St NW  (155 trips)
+13. 31202  14th & R St NW  (154 trips)
+14. 31505  Eckington Pl & Q St NE  (133 trips)
+15. 31125  15th & W St NW  (128 trips)
+16. 31124  14th & Irving St NW  (124 trips)
+17. 31104  Adams Mill & Columbia Rd NW  (122 trips)
+18. 31108  4th & M St SW  (121 trips)
+19. 31324  18th & New Hampshire Ave NW  (120 trips)
+20. 31203  14th St & Rhode Island Ave NW  (119 trips)
+
+LEAST USED STATIONS WITH OBSERVED TRIPS
+31061  S Kenmore St & 24th St S  (1 trips)
+31671  53rd & D St SE/C.W. Harris Elementary  (1 trips)
+31829  16th & Bangor St SE  (1 trips)
+31825  Fort Stanton Rec Center  (1 trips)
+31815  19th & Savannah St SE  (1 trips)
+31813  Alabama Ave & Stanton Rd SE / Shops at Park Village  (1 trips)
+32901  6035 Warehouse  (1 trips)
+32092  Castle Blvd & Castle Ln  (1 trips)
+32086  Briggs Chaney & Castle Dr  (1 trips)
+32082  Garland Ave & Walden Rd  (1 trips)
+Snapshot stations with no rides in this dataset  255
+
+MOST CONNECTED STATIONS
+Distinct outbound destinations in the observed graph.
+31600  5th & K St NW  81
+31101  14th & V St NW  76
+31623  Columbus Circle / Union Station  69
+31266  11th & M St NW  64
+31281  8th & O St NW  63
+31229  New Hampshire Ave & T St NW  61
+31615  6th & H St NE  60
+31201  15th & P St NW  59
+31200  Massachusetts Ave & Dupont Circle NW  58
+31104  Adams Mill & Columbia Rd NW  56
+
+MOST FREQUENT OBSERVED ROUTES
+
+Columbus Circle / Union Station to 6th & H St NE  13 rides  mean 4.24 minutes
+8th & F St NE to Columbus Circle / Union Station  12 rides  mean 5.10 minutes
+Eastern Market Metro / Pennsylvania Ave & 8th St SE to Lincoln Park / 13th & East Capitol St NE  11 rides  mean 6.05 minutes
+4th St & Madison Dr NW to 4th St & Madison Dr NW  10 rides  mean 40.34 minutes
+17th & P St NW to New Hampshire Ave & T St NW  9 rides  mean 3.26 minutes
+Lincoln Park / 13th & East Capitol St NE to Eastern Market Metro / Pennsylvania Ave & 8th St SE  8 rides  mean 6.74 minutes
+Columbus Circle / Union Station to 8th & F St NE  8 rides  mean 3.95 minutes
+Columbus Circle / Union Station to 13th & D St NE  8 rides  mean 7.99 minutes
+Maryland Ave & E St NE to Columbus Circle / Union Station  8 rides  mean 4.92 minutes
+15th & M St NW to 15th & W St NW  8 rides  mean 7.84 minutes
+4th & M St SW to 2nd & V St SW / James Creek Marina  7 rides  mean 7.09 minutes
+4th & M St SW to Maine Ave & 7th St SW  7 rides  mean 5.82 minutes
+1st & M St NE to New Jersey Ave & F St NW  7 rides  mean 7.33 minutes
+Columbus Circle / Union Station to 10th & H St NE  7 rides  mean 6.70 minutes
+Columbus Circle / Union Station to Maryland Ave & E St NE  7 rides  mean 5.39 minutes
+New Hampshire Ave & T St NW to 15th & P St NW  7 rides  mean 4.93 minutes
+37th & O St NW / Georgetown University to 34th St & Wisconsin Ave NW  7 rides  mean 10.50 minutes
+14th & V St NW to 11th & Girard St NW  6 rides  mean 5.15 minutes
+Park Pl & Rock Creek Church Rd NW to Georgia & New Hampshire Ave NW  6 rides  mean 2.47 minutes
+Potomac Ave & Half St SW to 4th & M St SW  6 rides  mean 5.12 minutes

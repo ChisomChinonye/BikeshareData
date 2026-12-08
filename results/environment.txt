@@ -1,0 +1,10 @@
+Java 23.0.2
+OS Windows 11 amd64
+Logical processors 12
+Warmup 3 x 1000 per structure. Measured repetitions 5.
+Search batch 1000 queries, 500 present and 500 absent. Delete batch 100 distinct IDs.
+Insertion includes n records. Traversal sums remaining trip IDs into a volatile checksum.
+Heap search/delete are arbitrary-key operations. Highest-priority removal is measured separately.
+Insertion allocation uses JVM per-thread allocated bytes. Heap-used readings include the whole running JVM.
+Both are memory proxies. They do not measure retained size of one structure. GC and JIT add noise.
+Thread CPU percentage uses current-thread CPU time divided by measured wall time.
